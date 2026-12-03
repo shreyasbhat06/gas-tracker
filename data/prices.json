@@ -6,16 +6,6 @@
       "source": "costco",
       "history": [
         {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.399,
-          "premium": 5.759
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.399,
-          "premium": 5.759
-        },
-        {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.399,
           "premium": 5.759
@@ -889,6 +879,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.999,
           "premium": 5.399
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.459
         }
       ]
     },
@@ -897,16 +892,6 @@
       "name": "Mission Valley",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.459,
-          "premium": 5.859
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.499,
-          "premium": 5.859
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.499,
@@ -1786,6 +1771,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.899,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 4.999,
+          "premium": 5.399
         }
       ]
     },
@@ -1794,16 +1784,6 @@
       "name": "Carmel Mountain",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.559,
-          "premium": 5.899
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.559,
-          "premium": 5.899
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.559,
@@ -2683,6 +2663,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.999,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.359
         }
       ]
     },
@@ -2691,16 +2676,6 @@
       "name": "SE San Diego",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.459,
-          "premium": 5.799
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.499,
-          "premium": 5.859
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.499,
@@ -3580,6 +3555,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.899,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 4.899,
+          "premium": 5.399
         }
       ]
     },
@@ -3588,16 +3568,6 @@
       "name": "La Mesa",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.399,
-          "premium": 5.759
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.459,
-          "premium": 5.759
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.459,
@@ -4477,6 +4447,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.759,
           "premium": 5.259
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 4.799,
+          "premium": 5.299
         }
       ]
     },
@@ -4485,16 +4460,6 @@
       "name": "Poway",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.599,
-          "premium": 5.999
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.699,
-          "premium": 5.999
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.699,
@@ -5374,6 +5339,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.959,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.399
         }
       ]
     },
@@ -5382,16 +5352,6 @@
       "name": "Santee",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.499,
-          "premium": 5.899
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.499,
-          "premium": 5.899
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.499,
@@ -6271,6 +6231,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.899,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.099,
+          "premium": 5.399
         }
       ]
     },
@@ -6279,16 +6244,6 @@
       "name": "Rancho Del Rey",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.359,
-          "premium": 5.799
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.359,
-          "premium": 5.799
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.359,
@@ -7168,6 +7123,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.999,
           "premium": 5.399
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.459
         }
       ]
     },
@@ -7176,16 +7136,6 @@
       "name": "Chula Vista",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.399,
-          "premium": 5.799
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.399,
-          "premium": 5.799
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.399,
@@ -8065,6 +8015,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.999,
           "premium": 5.399
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.399
         }
       ]
     },
@@ -8073,16 +8028,6 @@
       "name": "San Marcos",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.499,
-          "premium": 5.899
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.559,
-          "premium": 5.959
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.559,
@@ -8962,6 +8907,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.899,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 4.999,
+          "premium": 5.399
         }
       ]
     },
@@ -8970,16 +8920,6 @@
       "name": "Carlsbad",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.699,
-          "premium": 5.999
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.699,
-          "premium": 5.999
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.699,
@@ -9854,6 +9794,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.999,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.059,
+          "premium": 5.359
         }
       ]
     },
@@ -9862,16 +9807,6 @@
       "name": "Vista",
       "source": "costco",
       "history": [
-        {
-          "timestamp": "2026-09-03T17:30:35+00:00",
-          "regular": 5.559,
-          "premium": 5.839
-        },
-        {
-          "timestamp": "2026-09-04T06:55:18+00:00",
-          "regular": 5.599,
-          "premium": 5.899
-        },
         {
           "timestamp": "2026-09-04T17:21:30+00:00",
           "regular": 5.599,
@@ -10751,6 +10686,11 @@
           "timestamp": "2026-12-02T12:13:59+00:00",
           "regular": 4.959,
           "premium": 5.299
+        },
+        {
+          "timestamp": "2026-12-03T16:17:33+00:00",
+          "regular": 5.099,
+          "premium": 5.359
         }
       ]
     }
